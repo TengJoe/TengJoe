@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-label="JoeyD (@TengJoe) — Local-First Software, GNOME Desktop, AI Agent Tooling">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#eef3f9"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="18%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-green" cx="88%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#1a7f37" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#1a7f37" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-amber" cx="62%" cy="10%" r="32%">
+      <stop offset="0%" stop-color="#bc4c00" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#bc4c00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f2328"/>
+      <stop offset="100%" stop-color="#0969da"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#1a7f37" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#d0d7de" fill-opacity="0.7"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="960" height="260" rx="16" ry="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .cursor { animation: blink 1.1s steps(1, end) infinite; }
+      .status-dot { animation: pulse 2.4s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor, .status-dot { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base surface and ambient glows -->
+    <rect width="960" height="260" fill="url(#bg-grad)"/>
+    <rect width="960" height="260" fill="url(#dot-grid)"/>
+    <rect width="960" height="260" fill="url(#glow-blue)"/>
+    <rect width="960" height="260" fill="url(#glow-green)"/>
+    <rect width="960" height="260" fill="url(#glow-amber)"/>
+
+    <!-- Top chrome bar -->
+    <rect x="0" y="0" width="960" height="40" fill="#f6f8fa" fill-opacity="0.88"/>
+    <line x1="0" y1="40" x2="960" y2="40" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="26" cy="20" r="5.5" fill="#ff5f56"/>
+    <circle cx="44" cy="20" r="5.5" fill="#ffbd2e"/>
+    <circle cx="62" cy="20" r="5.5" fill="#27c93f"/>
+    <text x="82" y="24" class="mono" font-size="12" fill="#57606a">joeyd@github &#8212; ~/profile</text>
+
+    <circle cx="722" cy="20" r="4" fill="#1a7f37" class="status-dot"/>
+    <text x="734" y="24" class="mono" font-size="11" fill="#57606a" letter-spacing="0.6">LOCAL-FIRST &#183; OPEN SOURCE</text>
+
+    <!-- Left hero content -->
+    <text x="40" y="84" class="mono" font-size="13.5" fill="#1a7f37">$</text>
+    <text x="55" y="84" class="mono" font-size="13.5" fill="#1f2328">whoami</text>
+    <rect x="114" y="71" width="8" height="15" rx="1.5" fill="#0969da" class="cursor"/>
+
+    <text x="40" y="138" class="sans" font-size="42" font-weight="700" fill="url(#name-grad)" letter-spacing="-0.8">JoeyD</text>
+    <text x="180" y="138" class="mono" font-size="21" font-weight="500" fill="#57606a">@TengJoe</text>
+
+    <text x="40" y="172" class="sans" font-size="14.5" font-weight="400" fill="#57606a">Local-First Software &#183; GNOME Desktop &#183; AI Agent Tooling</text>
+
+    <line x1="40" y1="188" x2="460" y2="188" stroke="url(#accent-line)" stroke-width="1"/>
+
+    <!-- Tech chips -->
+    <g>
+      <rect x="40" y="202" width="66" height="28" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="56" cy="216" r="3.5" fill="#bc4c00"/>
+      <text x="66" y="220" class="mono" font-size="11.5" fill="#1f2328">Rust</text>
+
+      <rect x="116" y="202" width="80" height="28" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="132" cy="216" r="3.5" fill="#0969da"/>
+      <text x="142" y="220" class="mono" font-size="11.5" fill="#1f2328">Python</text>
+
+      <rect x="206" y="202" width="102" height="28" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="222" cy="216" r="3.5" fill="#3178c6"/>
+      <text x="232" y="220" class="mono" font-size="11.5" fill="#1f2328">TypeScript</text>
+
+      <rect x="318" y="202" width="118" height="28" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <circle cx="334" cy="216" r="3.5" fill="#1a7f37"/>
+      <text x="344" y="220" class="mono" font-size="11.5" fill="#1f2328">GNOME / GTK4</text>
+    </g>
+
+    <!-- Right mini terminal card -->
+    <g>
+      <rect x="556" y="58" width="368" height="174" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#d0d7de" stroke-width="1"/>
+      <path d="M556 70a12 12 0 0 1 12-12h344a12 12 0 0 1 12 12v18H556Z" fill="#f6f8fa"/>
+      <line x1="556" y1="88" x2="924" y2="88" stroke="#d0d7de" stroke-width="1"/>
+      <text x="572" y="77" class="mono" font-size="11" fill="#57606a">principles.toml</text>
+      <text x="908" y="77" text-anchor="end" class="mono" font-size="10.5" fill="#1a7f37">read-only</text>
+
+      <text x="572" y="114" class="mono" font-size="11.5" fill="#1a7f37">$</text>
+      <text x="585" y="114" class="mono" font-size="11.5" fill="#1f2328">cat principles.toml</text>
+
+      <text x="572" y="141" class="mono" font-size="11.5" fill="#0550ae">signal</text>
+      <text x="640" y="141" class="mono" font-size="11.5" fill="#57606a">=</text>
+      <text x="655" y="141" class="mono" font-size="11.5" fill="#0a3069">"useful &gt; flashy"</text>
+
+      <text x="572" y="164" class="mono" font-size="11.5" fill="#0550ae">defaults</text>
+      <text x="640" y="164" class="mono" font-size="11.5" fill="#57606a">=</text>
+      <text x="655" y="164" class="mono" font-size="11.5" fill="#0a3069">"safe &amp; reversible"</text>
+
+      <text x="572" y="187" class="mono" font-size="11.5" fill="#0550ae">runtime</text>
+      <text x="640" y="187" class="mono" font-size="11.5" fill="#57606a">=</text>
+      <text x="655" y="187" class="mono" font-size="11.5" fill="#0a3069">"local-first, zero-bloat"</text>
+
+      <text x="572" y="210" class="mono" font-size="11.5" fill="#0550ae">craft</text>
+      <text x="640" y="210" class="mono" font-size="11.5" fill="#57606a">=</text>
+      <text x="655" y="210" class="mono" font-size="11.5" fill="#0a3069">"incremental &gt; rewrite"</text>
+    </g>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="0.5" y="0.5" width="959" height="259" rx="16" ry="16" fill="none" stroke="#d0d7de" stroke-width="1"/>
+</svg>

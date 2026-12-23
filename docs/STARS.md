@@ -1,6 +1,6 @@
 # 开源收藏索引 · Star index
 
-[返回主页 / Back to profile](../README.md) · [GitHub Stars](https://github.com/TengJoe?tab=stars)
+[English Profile](../README.md) · [简体中文主页](../README.zh-CN.md) · [GitHub Stars](https://github.com/TengJoe?tab=stars)
 
 ## [AI Agent 与技能 · Agents](https://github.com/stars/TengJoe/lists/ai-agent-%E4%B8%8E%E6%8A%80%E8%83%BD-agents)
 
