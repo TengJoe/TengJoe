@@ -68,6 +68,6 @@
 
     <line x1="22" y1="196" x2="446" y2="196" stroke="#30363d" stroke-width="1"/>
     <text x="22" y="216" class="sans" font-size="10.5" fill="#8b949e">Source repos only &#183; excludes forks</text>
-    <text x="446" y="216" text-anchor="end" class="mono" font-size="10.5" fill="#8b949e">Updated 2026-12-25</text>
+    <text x="446" y="216" text-anchor="end" class="mono" font-size="10.5" fill="#8b949e">Updated 2026-12-26</text>
   </g>
 </svg>
